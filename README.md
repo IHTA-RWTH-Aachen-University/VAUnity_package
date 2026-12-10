@@ -39,7 +39,7 @@ vaunity_package/
 ├── Editor/          Editor-only scripts (e.g. the build step that copies VAServer into builds)
 ├── Runtime/
 │   ├── VACS.cs      C# binding for VA
-│   └── VAUnity/     VAUnity scripts (submodule)
+│   └── VAUnity/     VAUnity scripts
 ├── Samples/         Sample scene(s)
 ├── VAResources/
 │   ├── VAServer_v2024a/   VAServer incl. config (conf/) and native binding DLLs (bin/)
