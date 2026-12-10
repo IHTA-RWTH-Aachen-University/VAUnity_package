@@ -1,0 +1,25 @@
+# *.meta
+HTML
+*.bat
+# *.pdf
+#*.dll
+*.exe
+*.so*
+Thumbs.db
+.DS_Store
+*.asv
+*.xlsx
+*.docx
+*.csv
+*.h5
+*.ita
+*.fig
+#*.png
+#*.jpeg
+*.spk
+*.unv
+*.stl
+svnaccess
+*.lib
+*.exp
+# *.prefab

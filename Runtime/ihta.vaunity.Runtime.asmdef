@@ -1,0 +1,16 @@
+{
+    "name": "ihta.vaunity",
+    "references": [
+        "GUID:4bf35a45580e50d4783794da54c10351",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

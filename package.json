@@ -1,0 +1,23 @@
+{
+  "name": "com.ihta.vaunity",
+  "dependencies": {
+    "com.unity.inputsystem": "1.20.1"
+  },
+  "version": "1.2.3",
+  "displayName": "VAUnity",
+  "description": "Virtual Acoustics integration plugin for Unity.",
+  "unity": "6000.1",
+  "documentationUrl": "https://www.virtualacoustics.org/VA/documentation/",
+  "changelogUrl": "https://www.virtualacoustics.org/VA/download/#changelog",
+  "licensesUrl": "https://www.virtualacoustics.org/legal/",
+  "keywords": [
+    "keyword1",
+    "keyword2",
+    "keyword3"
+  ],
+  "author": {
+    "name": "Institute for Hearing Technology and Acoustics",
+    "url": "https://www.akustik.rwth-aachen.de",
+    "email": "post@akustik.rwth-aachen.de"
+  }
+}
